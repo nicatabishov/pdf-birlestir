@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PDF Birleştir</title>
+<meta name="description" content="PDF'leri at, kalite kaybı olmadan tek PDF al. Dosyalar cihazından çıkmaz.">
+<meta name="theme-color" content="#b3001b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header>
+  <h1>PDF Birleştir</h1>
+  <button id="kur" class="ust" hidden>Uygulamayı kur</button>
+</header>
+<main>
+  <section id="alan">
+    <p class="buyuk"><span class="pc">PDF'leri buraya bırak</span><span class="tel">PDF'leri seç</span></p>
+    <p class="kucuk pc">Klasör de bırakabilirsin</p>
+    <div class="dugmeler">
+      <button id="sec" class="ana">PDF seç</button>
+      <button id="klasor" class="pc">Klasör seç</button>
+    </div>
+    <input id="dosya" type="file" accept="application/pdf,.pdf" multiple hidden>
+    <input id="dizin" type="file" webkitdirectory hidden>
+  </section>
+  <p id="mesaj" role="status" hidden></p>
+  <section id="listeKutu" hidden>
+    <div class="listeUst">
+      <h2 id="ozet"></h2>
+      <button id="sirala">A–Z sırala</button>
+      <button id="temizle">Temizle</button>
+    </div>
+    <ol id="liste"></ol>
+  </section>
+  <p class="gizlilik">Dosyalar internete gönderilmez, işlem cihazında yapılır.</p>
+</main>
+<footer id="alt" hidden>
+  <div class="ic">
+    <div id="ilerleme"><i></i></div>
+    <p id="durum" role="status"></p>
+    <div class="kaydet">
+      <label><span class="sr">Dosya adı</span><input id="ad" autocomplete="off" spellcheck="false"><span>.pdf</span></label>
+      <button id="paylas" hidden>Paylaş</button>
+      <button id="indir" class="ana" disabled>Kaydet</button>
+    </div>
+  </div>
+</footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
